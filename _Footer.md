@@ -1,0 +1,1 @@
+**Copyright © Giovanni di Dio Bruno 2020 under MIT license.**
